@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "title": "Artificial Intelligence",
+        "author": "Yar Muhammad Uwaim",
+        "year": 2024
+    },
+    {
+        "id": 2,
+        "title": "Software Engineering Principles",
+        "author": "Ali Raza",
+        "year": 2025
+    },
+    {
+        "id": 4,
+        "title": "Data Science",
+        "author": "Ali Raza",
+        "year": 2006
+    }
+]
